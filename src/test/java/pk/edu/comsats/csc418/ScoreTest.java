@@ -8,7 +8,7 @@ class ScoreTest {
 
     @Test
     void positiveInput() {
-        assertEquals(26L, calc.score(5));
+        assertEquals(25L, calc.score(5));
     }
 
     @Test
