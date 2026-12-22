@@ -1,4 +1,4 @@
-FROM eclipse-temurin:17-jre-alpine
+FROM eclipse-temurin:17-jre-jammy
 LABEL org.opencontainers.image.title="shopcalc"
 WORKDIR /app
 COPY target/shopcalc.jar /app/shopcalc.jar
