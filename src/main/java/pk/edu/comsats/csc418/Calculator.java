@@ -14,6 +14,11 @@ public class Calculator {
         return a * b;
     }
 
+    // FA23-BSE-200: K = (200 mod 9) + 2 = 4; C = 200 mod 13 = 5.
+    public long score(int x) {
+        return 4L * x + 5;
+    }
+
     public int divide(int a, int b) {
         if (b == 0) {
             throw new IllegalArgumentException("Cannot divide by zero");
