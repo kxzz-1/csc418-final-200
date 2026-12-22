@@ -1,0 +1,19 @@
+groups:
+  - name: shopcalc-alerts
+    rules:
+      - alert: AppDown
+        expr: up{job="shopcalc"} == 0
+        for: 1m
+        labels:
+          severity: critical
+        annotations:
+          summary: ShopCalc scrape target is down
+          description: ShopCalc has been unreachable for at least one minute.
+      - alert: HighCPU
+        expr: (100 - 100 * avg by (instance) (rate(node_cpu_seconds_total{job="node_exporter",mode="idle"}[2m]))) > 60
+        for: 1m
+        labels:
+          severity: warning
+        annotations:
+          summary: CPU utilization exceeds 60 percent
+          description: The average non-idle CPU utilization has exceeded 60 percent for at least one minute.
