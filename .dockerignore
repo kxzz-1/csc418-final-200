@@ -1,0 +1,4 @@
+*
+!target/
+!target/shopcalc.jar
+!Dockerfile
